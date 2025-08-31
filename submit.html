@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment Submit</title>
+  <style>
+   
+    nav {
+        width: 100%;
+      background: #1e3a8a;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #facc15;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f9fafb;
+    }
+    h1 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 350px;
+      margin-bottom: 20px;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    .drag-drop {
+      border: 2px dashed #2563eb;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      color: #555;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .drag-drop:hover {
+      background: #f0f4ff;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Assignment Submission</h1>
+
+
+  <nav>
+    <a href="Profile.html">Profile</a>
+    <a href="index.html">Assignments</a>
+    <a href="submit.html">Submit</a>
+    
+  </nav>
+
+  <!-- Email Submission Form -->
+  <form name="assignment-email" method="POST" data-netlify="true">
+    <input type="email" name="email" placeholder="Enter your email" required>
+    <button type="submit">Submit via Email</button>
+  </form>
+
+  <!-- File Upload with Drag & Drop -->
+  <form name="assignment-upload" method="POST" data-netlify="true" enctype="multipart/form-data">
+    <div class="drag-drop">
+      <p>📂 Drag & drop your assignment file here<br>or click to upload</p>
+      <input type="file" name="file" required>
+    </div>
+    <button type="submit">Upload Assignment</button>
+  </form>
+
+</body>
+</html>
